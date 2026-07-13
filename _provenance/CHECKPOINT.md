@@ -86,3 +86,7 @@ Items 1–4 below were approved as presented on 2026-07-12, subject to the three
 3. The 5-file portable architecture (START / PRINCIPLES / STRUCTURES / METABOLISM / ADOPTION) — approved (STRUCTURES decay content per amendment 1).
 4. The do-not-generalize list — approved.
 5. Commit authorization — `_provenance/` only.
+
+## Later Phase 4 approval
+
+The user approved three later decisions for the Phase 4 final candidate on 2026-07-13; they are recorded in [PHASE4_APPROVAL_ADDENDUM.md](PHASE4_APPROVAL_ADDENDUM.md). That addendum amends the controlling synthesis authority where stated without changing this checkpoint's historical account of what Phase 2 approved.

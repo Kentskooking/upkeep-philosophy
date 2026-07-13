@@ -12,6 +12,7 @@ Contents:
 - `audits/` — adversarial audit reports and fix logs for Phase 1, and later traceability/portability review artifacts.
 - `PRINCIPLE_INVENTORY.md` — master index of consolidated principles.
 - `CONTRADICTION_REGISTER.md` — logged conflicts and overlaps, deliberately left unresolved until synthesis.
+- `PHASE4_APPROVAL_ADDENDUM.md` — the dated user approval that amends the Phase 4 synthesis authority without rewriting the Phase 2 checkpoint.
 
 Rules for this directory:
 
