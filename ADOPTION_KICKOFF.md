@@ -16,19 +16,34 @@
 
 ## Invocation Contract
 
-Prefer to run the adoption agent from the target project's normal working root. Point the agent to this file and provide, when known:
+### Zero-Parameter Quick Start
+
+For ordinary whole-repository adoption, run the agent from the target repository's normal working root and give it this one canonical invocation. Replace only the launcher path; the remaining lines tell the agent how to resolve and record the defaults:
 
 ```text
-Target root: <repository, project, or document-store root>
-Declared adoption scope: <exact closable scope>
-Authority for this transaction: <operator and governing basis>
+Follow <path-to-distribution>/ADOPTION_KICKOFF.md to adopt the adjacent five-file corpus into the current repository. Use the launcher's zero-parameter defaults, preserve all pre-existing work, and stop at every authorization and certification gate.
+Target root: the one unambiguous current repository root
+Declared adoption scope: the whole current repository
+Authority for this transaction: the current operator's explicit adoption request is supplied intent; establish its governing basis and limits before any write
 Mode: assessment-and-plan
-Corpus source: <directory containing this file and portable/>
+Corpus source: the directory containing the invoked launcher and its adjacent portable/ directory
 ```
 
-`assessment-and-plan` is the default mode. It permits read-only preflight and, only under established authorization after the target, scope, and transaction authority are recorded, the bootstrap-control writes required by the selected entry procedure. It does not authorize repair of inherited material, public route changes in an existing project, certification, staging, committing, publishing, or unrelated cleanup.
+Before entering the preflight, verify the exact five-file source and record its deterministic identity. The scope default applies only because the canonical invocation says `current repository`; do not apply it to a vaguely named project, monorepo subset, document-store scope, or session with multiple plausible roots. The operator request is not proof of higher authority and cannot waive an applicable constraint.
 
-If the target root is not supplied, propose the current project root only when it is unambiguous. If the target, scope, or authority is materially ambiguous, continue with safe read-only orientation, state a proposed binding, and stop before the dependent mutation. Never infer authority from filesystem access, tool capability, or knowledge of a path.
+Do not default the entry point, host roles, thresholds, layout, landing surface, history or certification mapping, applicability owner, seed location, or any other host fact. Derive Entry Point A or B only from the target's transaction-start evidence under § Preflight And Entry Selection, and record every host binding as supplied, verified, proposed-pending, or blocking under § Bind The Host Contract.
+
+Zero-parameter means zero required setup fields, not zero host decisions or approval gates. If the source, target, whole-repository scope, transaction authority, transaction-start state, existing-adoption state, or ownership of overlapping work cannot be established unambiguously, continue only with safe read-only orientation, state the proposed binding and evidence needed, and stop before dependent mutation. Do not infer that the distribution checkout itself is the target merely because it is the current root. If source and target overlap, distinguish an explicitly supplied in-target candidate from accidental self-adoption before writing; unresolved overlap is blocking.
+
+The quick start grants no additional permission beyond `assessment-and-plan`. In particular, it does not authorize source edits, inherited-material repair, an existing project's public-route changes, certification, staging, committing, pushing, publishing, destructive disposition, or unrelated cleanup. Produce the required first-pass dossier and stop at § Approval And Continuation Gate unless the operator later authorizes an exact continuation.
+
+### Explicit Bindings And Overrides
+
+Prefer to run the adoption agent from the target project's normal working root. To override a safe default, to adopt less than the whole current repository, or when a default cannot be resolved, use the canonical invocation above and supply a replacement value for each affected labeled line: `Target root`, `Declared adoption scope`, `Authority for this transaction`, `Mode`, or `Corpus source`. An omitted value retains its default only when that default remains unambiguous; otherwise it is unresolved and blocks dependent mutation.
+
+In either invocation form, `assessment-and-plan` is the default mode. It permits read-only preflight and, only under established authorization after the target, scope, and transaction authority are recorded, the bootstrap-control writes required by the selected entry procedure. It does not authorize repair of inherited material, public route changes in an existing project, certification, staging, committing, publishing, or unrelated cleanup.
+
+If the target root is not supplied, propose the current project root only when it is unambiguous. Do not infer that the distribution checkout itself is the target merely because it is current. If source and target roles overlap materially, or if the target, scope, or authority is materially ambiguous, continue with safe read-only orientation, state a proposed binding, and stop before the dependent mutation. Never infer authority from filesystem access, tool capability, or knowledge of a path.
 
 ## Fixed Boundaries
 
@@ -54,7 +69,7 @@ Before copying bootstrap material or treating the corpus as selected:
 3. Resolve the target root and declared scope. Capture its current state, history/index state when applicable, and pre-existing material before installing anything.
 4. Identify applicable governing authority and the authorization basis for the adoption transaction. Keep descriptive truth and normative authority separate.
 5. Inspect the target for a certified adoption or a durable pending adoption transaction covering the declared scope:
-   - If adoption is certified, do not rerun entry unless a genuinely new scope is being adopted. Route ordinary work through the target's surviving project entry and `START.md`; route a successor corpus through `START.md` § Corpus Self-Maintenance's exact-set amendment path.
+   - If adoption is certified, do not rerun entry unless a genuinely new scope is being adopted. Route ordinary work through the target's surviving project entry when one exists; otherwise use the certified fact-free landing adapter until first-owner cutover. From either surviving entry route, continue to `START.md`. Route a successor corpus through `START.md` § Corpus Self-Maintenance's exact-set amendment path.
    - If adoption is pending, validate and resume its recorded source identity, target baseline, entry point, scope, approvals, and current state. Do not recompute its entry point from today's bootstrap artifacts.
    - Only a scope with no covering adoption transaction selects a new entry point from its transaction-start state.
 6. For a new adoption transaction, fix the entry point from the target state at transaction start:
@@ -189,6 +204,6 @@ A later write-enabled continuation must:
 
 ## Launcher Exit
 
-After certified adoption, ordinary workers enter through the target's surviving project entry, then `START.md`, `PRINCIPLES.md` § The Constitutional Kernel, the current applicability relation, and only the task-relevant active contracts. This launcher has no standing authority inside the adopted scope unless the host deliberately retains it under a declared role and maintenance contract.
+After certified adoption, ordinary workers enter through the target's surviving project entry when one exists; otherwise they use the certified fact-free landing adapter until the first-owner cutover establishes that entry. From the surviving entry route, continue to `START.md`, `PRINCIPLES.md` § The Constitutional Kernel, the current applicability relation, and only the task-relevant active contracts. This launcher has no standing authority inside the adopted scope unless the host deliberately retains it under a declared role and maintenance contract.
 
 Report final state with: target and scope; Entry A or B; source identity; installed candidate location; current adoption/certification status; applicability owner and route; files changed; verification actually run; blockers or residual drift; and the exact next authorized action.
